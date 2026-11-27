@@ -114,8 +114,7 @@ do
   local servers = {
     clangd = {},
     gopls = {},
-    -- pyright = {},
-    -- rust_analyzer = {},
+    rust_analyzer = {},
     --
     -- Some languages (like typescript) have entire language plugins that can be useful:
     --    https://github.com/pmizio/typescript-tools.nvim
@@ -126,8 +125,10 @@ do
     -- python setup (lint + type checking)
     ruff = {},
     ty = {},
+    -- pyright = {},
 
-    -- julials = {},
+    julials = {},
+    bashls = {},
 
     -- Solidity
     solidity_ls = {},
